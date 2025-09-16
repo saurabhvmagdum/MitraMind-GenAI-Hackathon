@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "memory-game",
+      "description": "A card matching memory game to test your focus.",
+      "imageUrl": "https://picsum.photos/seed/game1/600/400",
+      "imageHint": "brain puzzle"
+    },
+    {
+      "id": "reaction-time-game",
+      "description": "Test your reflexes and see how quickly you can react.",
+      "imageUrl": "https://picsum.photos/seed/game2/600/400",
+      "imageHint": "stopwatch timer"
+    },
+    {
+      "id": "mood-survey-game",
+      "description": "A quick survey to track your mood over time.",
+      "imageUrl": "https://picsum.photos/seed/game3/600/400",
+      "imageHint": "smiley faces"
+    }
+  ]
 }
